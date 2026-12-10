@@ -4,7 +4,7 @@
 [![docs.rs](https://img.shields.io/docsrs/lexio-rent)](https://docs.rs/lexio-rent)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Async Rust client for the [Lexio Rent API](https://docs.lexio.rent) v1. It covers the **93 operations** of the API: fleet, catalogue, pricing, quotes, rentals, pick-up and return, payments, maintenance and the event feed.
+Async Rust client for the [Lexio Rent API](https://docs.lexio.rent) v1. It covers the **93 operations** of OpenAPI spec 1.0.5 of the API: fleet, catalogue, pricing, quotes, rentals, pick-up and return, payments, maintenance and the event feed.
 
 <a href="https://lexio.rent/logiciel-location-voiture">Lexio Rent</a> is rental management software for professional car, van and two-wheeler rental companies: planning, contracts, check-in/check-out inspections, deposits and fleet maintenance. The API connects it to a booking site, an accounting system, a data warehouse or an AI agent.
 
